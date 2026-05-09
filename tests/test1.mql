@@ -1,0 +1,5 @@
+LOAD students.csv
+SELECT name, marks
+WHERE marks > 80
+SORT BY marks DESC
+PRINT

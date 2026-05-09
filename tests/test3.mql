@@ -1,0 +1,4 @@
+LOAD products.csv
+SELECT product_name, price
+SORT BY price ASC
+PRINT

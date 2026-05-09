@@ -1,0 +1,4 @@
+LOAD employees.csv
+SELECT *
+WHERE department = "Engineering"
+PRINT

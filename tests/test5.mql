@@ -1,0 +1,3 @@
+LOAD students.csv
+SELECT name, grade
+PRINT
